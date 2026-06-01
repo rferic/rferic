@@ -1,16 +1,25 @@
-## Hi there 👋
+## 👋 Hi, I'm Eric RF
 
-<!--
-**rferic/rferic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build things for the people I care about.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🏠 027Apps
+
+[**027Apps**](https://github.com/rferic/027apps) is my main project — a self-hosted app platform for families and groups. It started as a todo list for my household and grew into an extensible system with auth, i18n (6 languages), admin panel, and a pluggable app architecture.
+
+Stack: Next.js 16 · React 19 · Supabase · TypeScript · Tailwind CSS v4
+
+### 🔨 Other projects
+
+| Project | Description |
+|---------|-------------|
+| — | — |
+
+### 🧰 Toolbox
+
+`TypeScript` · `React` · `Next.js` · `Node.js` · `PostgreSQL` · `Tailwind CSS` · `Docker`
+
+---
+
+*Building in public, one sprint at a time.*
