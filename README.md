@@ -1,6 +1,6 @@
 ## Hi, I'm Eric RF
 
-Senior Full-Stack Developer & Analyst. Laravel veteran, Vue/React frontend, now diving into AI.
+Senior Full-Stack Developer & Analyst. Laravel from the trenches, Vue/React on the frontend, now diving into AI. Building things that work — clean code, strong opinions, and plenty of coffee.
 
 ### Tech Stack
 
